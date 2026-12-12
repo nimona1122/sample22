@@ -1,0 +1,26 @@
+/* h1{
+    background-color: blue;
+    font-size: 2px;
+    font-weight: bold;
+}
+*/
+img{
+    height: 20px;
+    width: 20px;
+} 
+
+aside{
+    padding: 4px;
+    background: #675050;
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+    width: 20%;
+}
+
+/* .tablestyle{
+    border: 10px;
+    border-radius: 10px;
+    border-width: 10px;
+    border-color: black;
+} */
